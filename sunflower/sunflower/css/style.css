@@ -1,0 +1,173 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap");
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --cor-primaria: #f2f28d;
+    --cor-secundaria: #00001f;
+    --fonte-base: "Fredoka", "Varela Round", "Nunito", sans-serif;
+     --cor-fundo: #FFF9DB;   /* troque aqui pelas outras opções */
+     --cor-card: #FFECB3;
+}
+.hero{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.hero video{
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.conteudo {
+    position: relative;
+    z-index: 1;
+    color: var(--cor-primaria);
+    padding: 150px 50px;
+}
+header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    color: var(--cor-primaria);
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-family: var(--fonte-base);
+}
+.titulo{
+    display: flex;
+    flex-direction: row;
+
+}
+.t1{
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-base);
+}
+.t2{
+    color: var(--cor-primaria);
+    font-family: var(--fonte-base);
+}
+.frase{
+    display: flex;
+    position: relative;
+    top:20%;
+    left: 10%;
+    flex-direction: column;
+    z-index: 1;
+    font-size: 40px;
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    background-color: var(--cor-fundo);
+    padding: 30px;
+}
+
+.card img {
+    width: 50%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card {
+    background: var(--cor-fundo);
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    font-family: var(--fonte-base);
+}
+.frase_card{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 2%;
+    font-size: 20px;
+}
+.frase_card h3{
+    font-size: 40px;
+}
+.frase_card p{
+    font-size: 25px;
+
+
+}
+
+
+@media (max-width: 1200px) {
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+        .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .frase_card h3 {
+        font-size: 28px;
+    }
+
+    .frase_card p {
+        font-size: 18px;
+    }
+    .frase{
+        font-size: 20px;
+        display: flex;
+        position: relative;
+        top:30%;
+        left: 10%;
+    }
+    header{
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .frase_card h3 {
+        font-size: 28px;
+    }
+
+    .frase_card p {
+        font-size: 18px;
+    }
+        .frase{
+        font-size: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+}
