@@ -1,23 +1,31 @@
-
 @import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap");
-*{
+
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
-:root{
+
+html {
+    scroll-behavior: ;
+}
+
+:root {
     --cor-primaria: #f2f28d;
     --cor-secundaria: #00001f;
     --fonte-base: "Fredoka", "Varela Round", "Nunito", sans-serif;
-     --cor-fundo: #FFF9DB;   /* troque aqui pelas outras opções */
-     --cor-card: #FFECB3;
+    --cor-fundo: #FFF9DB;
+    /* troque aqui pelas outras opções */
+    --cor-card: #FFECB3;
 }
-.hero{
+
+.hero {
     height: 100vh;
     position: relative;
     overflow: hidden;
 }
-.hero video{
+
+.hero video {
     top: 0;
     left: 0;
     position: absolute;
@@ -33,6 +41,7 @@
     color: var(--cor-primaria);
     padding: 150px 50px;
 }
+
 header {
     position: relative;
     z-index: 1;
@@ -55,23 +64,27 @@ nav a {
     text-decoration: none;
     font-family: var(--fonte-base);
 }
-.titulo{
+
+.titulo {
     display: flex;
     flex-direction: row;
 
 }
-.t1{
+
+.t1 {
     color: var(--cor-secundaria);
     font-family: var(--fonte-base);
 }
-.t2{
+
+.t2 {
     color: var(--cor-primaria);
     font-family: var(--fonte-base);
 }
-.frase{
+
+.frase {
     display: flex;
     position: relative;
-    top:20%;
+    top: 20%;
     left: 10%;
     flex-direction: column;
     z-index: 1;
@@ -101,17 +114,20 @@ nav a {
     border-radius: 10px;
     font-family: var(--fonte-base);
 }
-.frase_card{
+
+.frase_card {
     display: flex;
     align-items: flex-start;
     flex-direction: column;
     margin: 2%;
     font-size: 20px;
 }
-.frase_card h3{
+
+.frase_card h3 {
     font-size: 40px;
 }
-.frase_card p{
+
+.frase_card p {
     font-size: 25px;
 
 
@@ -122,34 +138,7 @@ nav a {
     .sobre {
         grid-template-columns: 1fr;
     }
-        .card {
-        flex-direction: column;
-    }
 
-    .card img {
-        width: 100%;
-    }
-
-    .frase_card h3 {
-        font-size: 28px;
-    }
-
-    .frase_card p {
-        font-size: 18px;
-    }
-    .frase{
-        font-size: 20px;
-        display: flex;
-        position: relative;
-        top:30%;
-        left: 10%;
-    }
-    header{
-        font-size: 20px;
-    }
-}
-
-@media (max-width: 600px) {
     .card {
         flex-direction: column;
     }
@@ -165,9 +154,57 @@ nav a {
     .frase_card p {
         font-size: 18px;
     }
-        .frase{
+
+    .frase {
+        font-size: 20px;
+        display: flex;
+        position: relative;
+        top: 30%;
+        left: 10%;
+    }
+
+    header {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 680px) {
+
+    header{
+        font-size: 0.7rem;
+        padding: 5%;
+        margin: 0;
+        gap: 3%;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .frase_card h3 {
+        font-size: 28px;
+    }
+
+    .frase_card p {
+        font-size: 18px;
+    }
+
+    .frase {
         font-size: 10px;
         display: flex;
         flex-direction: column;
+    }
+}
+
+@media (max-width: 400px){
+    header{
+        font-size: 0.5rem;
+        padding: 0;
+        margin: 0;
+        gap: 3%;
     }
 }
